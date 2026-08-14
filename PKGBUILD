@@ -1,7 +1,7 @@
 # Maintainer: MicLeh <micleh at proton me>
 # Uses the unpacked-linux tarball from GitHub releases (no signature validation needed)
 pkgname=tutanota-desktop-unpacked
-pkgver=356.260805.0
+pkgver=357.260812.1
 pkgrel=1
 pkgdesc="The desktop client for Tutanota, the secure e-mail service. (GitHub tarball build)"
 arch=('x86_64')
