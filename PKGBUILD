@@ -15,7 +15,7 @@ depends=(
 )
 source=("tutanota-desktop-${pkgver}-unpacked-linux.tar.gz::https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-${pkgver}/tutanota-desktop-${pkgver}-unpacked-linux.tar.gz"
         "tutanota-desktop.desktop")
-sha256sums=('dbeac5b2e01c7d8138e62be2bf4e8fb4796562de4a418761da1acaf06079855c'
+sha256sums=('a9a26815196f764ed5c192a22f927ecbea6c4cf6b602aa766d5be8ad541a6e83'
             '61b9b3e2e5b909d04cd852251744ae0a577cda0d073d6b02bdad472454a75afa')
 
 package() {
