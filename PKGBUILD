@@ -1,7 +1,7 @@
 # Maintainer: MicLeh <micleh at proton me>
 # Uses the unpacked-linux tarball from GitHub releases (no signature validation needed)
 pkgname=tutanota-desktop-unpacked
-pkgver=357.260812.1
+pkgver=359.260904.0
 pkgrel=1
 pkgdesc="The desktop client for Tutanota, the secure e-mail service. (GitHub tarball build)"
 arch=('x86_64')
@@ -15,7 +15,7 @@ depends=(
 )
 source=("tutanota-desktop-${pkgver}-unpacked-linux.tar.gz::https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-${pkgver}/tutanota-desktop-${pkgver}-unpacked-linux.tar.gz"
         "tutanota-desktop.desktop")
-sha256sums=('a9a26815196f764ed5c192a22f927ecbea6c4cf6b602aa766d5be8ad541a6e83'
+sha256sums=('f2a10fe724717608d1e916fe5eefb1560dc4d2a653bcfe3f0cbbfdd2d9a34893'
             '61b9b3e2e5b909d04cd852251744ae0a577cda0d073d6b02bdad472454a75afa')
 
 package() {
