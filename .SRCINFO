@@ -1,0 +1,17 @@
+pkgbase = tutanota-desktop-unpacked
+	pkgdesc = The desktop client for Tutanota, the secure e-mail service. (GitHub tarball build)
+	pkgver = 377.261215.0
+	pkgrel = 1
+	url = https://tuta.com/secure-email
+	arch = x86_64
+	license = GPL-3.0-or-later
+	depends = alsa-lib
+	depends = gtk3
+	depends = libsecret
+	depends = nss
+	source = tutanota-desktop-377.261215.0-unpacked-linux.tar.gz::https://github.com/tutao/tutanota/releases/download/tutanota-desktop-release-377.261215.0/tutanota-desktop-377.261215.0-unpacked-linux.tar.gz
+	source = tutanota-desktop.desktop
+	sha256sums = 3739f082e1ae3750ce97f655907d937efee63503c91791cf72a8cbc8968d0beb
+	sha256sums = 61b9b3e2e5b909d04cd852251744ae0a577cda0d073d6b02bdad472454a75afa
+
+pkgname = tutanota-desktop-unpacked
